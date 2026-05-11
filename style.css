@@ -1,0 +1,101 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #ffd6e8, #c2f0ff, #d9ffe3);
+  background-size: 400% 400%;
+  animation: bgMove 10s ease infinite;
+  text-align: center;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+@keyframes bgMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.box {
+  background: rgba(255,255,255,0.85);
+  backdrop-filter: blur(12px);
+  padding: 24px;
+  margin: auto;
+  max-width: 520px;
+  border-radius: 24px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+  border: 2px solid rgba(255,255,255,0.5);
+}
+
+h2 {
+  color: #ff5c8a;
+  font-weight: bold;
+}
+
+button {
+  margin: 8px 0;
+  padding: 14px;
+  width: 100%;
+  cursor: pointer;
+  border-radius: 14px;
+  border: none;
+  background: #fff;
+  font-size: 15px;
+  transition: 0.3s;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.08);
+}
+
+button:hover {
+  transform: scale(1.03);
+  background: #fff6fb;
+}
+
+/* ปุ่มที่เลือก */
+.selected {
+  background: linear-gradient(135deg, #ff7eb3, #7afcff) !important;
+  color: white;
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+img {
+  width: 200px;
+  border-radius: 18px;
+  margin-top: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  border: 3px solid white;
+}
+
+.result-card {
+  background: rgba(255,255,255,0.9);
+  max-width: 520px;
+  margin: 25px auto;
+  padding: 28px;
+  border-radius: 28px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  animation: pop 0.5s ease;
+}
+
+.result-title {
+  font-size: 28px;
+  margin-top: 10px;
+  color: #ff5c8a;
+}
+
+.result-desc {
+  margin-top: 15px;
+  font-size: 15px;
+  line-height: 1.8;
+  color: #444;
+  text-align: left;
+}
+
+.btn-restart {
+  margin-top: 18px;
+  background: linear-gradient(135deg, #ffb6c1, #8be9fd);
+  color: white;
+  font-weight: bold;
+}
+
+@keyframes pop {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
